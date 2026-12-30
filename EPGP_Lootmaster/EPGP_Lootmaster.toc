@@ -1,8 +1,9 @@
 ﻿## Interface: 50400
+## X-SIRUS-VERSION: 1
 ## Title: EPGP LootMaster - |cFFFF8080Core|r
 ## Author: Sirus
 ## Version: 0.4.8
-## Notes: |@Version: 2@|Распределение лута для EPGP
+## Notes: Распределение лута для EPGP
 ## OptionalDeps: EPGP
 ## SavedVariables: EPGPLootMaster
 

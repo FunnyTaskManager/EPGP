@@ -1,6 +1,7 @@
 ## Interface: 50400
+## X-SIRUS-VERSION: 1
 ## Title: EPGP
-## Notes: |@Version: 2@|Effort Points/Gear Points Loot System
+## Notes: Effort Points/Gear Points Loot System
 ## Author: Sirus
 ## Version: 5.5.16
 ## OptionalDeps: DBM-Core, BigWigs_Core
